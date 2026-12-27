@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.nightmarechess.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["PlayerEntityRendererMixin", "LivingEntityRendererMixin", "CameraMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "nightmare_chess:block/chess_trap_block"
+    }
+  }
+}

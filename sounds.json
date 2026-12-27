@@ -1,0 +1,47 @@
+{
+  "the_rook": {
+    "subtitle": "subtitles.nightmare_chess.the_rook",
+    "sounds": [
+      {
+        "name": "nightmare_chess:the_rook",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "blunder": {
+    "subtitle": "subtitles.nightmare_chess.blunder",
+    "sounds": [
+      {
+        "name": "nightmare_chess:blunder",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "checkmate": {
+    "subtitle": "subtitles.nightmare_chess.checkmate",
+    "sounds": [
+      {
+        "name": "nightmare_chess:checkmate",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "scream": {
+    "subtitle": "subtitles.nightmare_chess.scream",
+    "sounds": [
+      {
+        "name": "nightmare_chess:scream",
+        "attenuation_distance": 40
+      }
+    ]
+  },
+  "trap_alarm": {
+    "subtitle": "subtitles.nightmare_chess.trap_alarm",
+    "sounds": [
+      {
+        "name": "nightmare_chess:trap_alarm",
+        "attenuation_distance": 40
+      }
+    ]
+  }
+}

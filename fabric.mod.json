@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "nightmare_chess",
+  "version": "${version}",
+  "name": "Nightmare GothamChess",
+  "description": "Horror machinima morph mod (unofficial fan parody).",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.nightmarechess.NightmareChess"],
+    "client": ["com.nightmarechess.client.NightmareChessClient"]
+  },
+  "mixins": [
+    { "config": "nightmare_chess.client.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

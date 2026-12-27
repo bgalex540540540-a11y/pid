@@ -1,0 +1,15 @@
+{
+  "item.nightmare_chess.the_rook_item": "The Rook",
+  "item.nightmare_chess.knight_blink": "Knight's Blink",
+  "item.nightmare_chess.jumpscare_scream": "Jumpscare Scream",
+  "item.nightmare_chess.soundboard_rook": "Soundboard: THE ROOK!",
+  "item.nightmare_chess.soundboard_blunder": "Soundboard: BLUNDER!",
+  "item.nightmare_chess.soundboard_checkmate": "Soundboard: CHECKMATE!",
+  "block.nightmare_chess.chess_trap_block": "Chess Trap Block",
+  "entity.nightmare_chess.rook": "Falling Rook",
+  "subtitles.nightmare_chess.the_rook": "Someone shouts about a rook",
+  "subtitles.nightmare_chess.blunder": "Someone shouts BLUNDER",
+  "subtitles.nightmare_chess.checkmate": "Someone declares checkmate",
+  "subtitles.nightmare_chess.scream": "Distorted scream",
+  "subtitles.nightmare_chess.trap_alarm": "Trap alarm"
+}
